@@ -135,7 +135,7 @@ def render(root: Path) -> str:
         "",
         "> **English summary.** Traceability matrix, generated from `compliance/controls.toml` and "
         "`compliance/texts.toml`: every control of the kit is linked to at least one legal text and at least "
-        "one automated test, and CI fails otherwise. A text marked \"à vérifier\" has not been read on its "
+        'one automated test, and CI fails otherwise. A text marked "à vérifier" has not been read on its '
         "primary source yet; its link is proposed, not established.",
         "",
         "Générée par `make traceability` depuis `compliance/controls.toml` et `compliance/texts.toml` ; "

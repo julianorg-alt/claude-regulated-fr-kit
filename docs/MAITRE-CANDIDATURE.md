@@ -1,6 +1,6 @@
 # Passation maître : projets vitrines de la candidature
 
-État au 28/11/2026. Inventaire fait par lecture (sous-agents Haiku), sans exécution des tests : tout "non vérifié" l'est réellement.
+État au 29/11/2026. Inventaire fait par lecture (sous-agents Haiku), sans exécution des tests : tout "non vérifié" l'est réellement.
 
 Règles : dépôts publics sans fusion par l'API, commit anonyme, aucun nom de client ni donnée interne ni secret ni info personnelle, relecture Opus avant toute publication. Rien n'est envoyé à Anthropic ni à un tiers : brouillons seulement. Aucun fait, chiffre ou expérience inventé dans un texte de candidature : `[À COMPLÉTER]`.
 
@@ -47,3 +47,20 @@ Règles : dépôts publics sans fusion par l'API, commit anonyme, aucun nom de c
 - `resume-ats-linkedin-optimizer` (artificialguybr, MIT, commit 210486f1d14013f740a067ad24652a6dae51523f) : CV, LinkedIn, lettre, contrôle ATS, zéro invention.
 - `cv-screener` (LoreJob, MIT, commit 2da1e9828aa5f41a8dd2bdb29c14b406f4d229cb) : relecture sévère par un recruteur de secteur.
 - `ats-latex-cv` (NoahMustafa, sans licence, commit 5e4e0b4dec4ad14f6b8d770e757050168a535ba5) : usage local seulement, non redistribué.
+
+## À faire par Julian (seul lui peut ou doit le faire)
+
+Mis à jour le 29/11/2026. Ce que les sessions peuvent faire elles-mêmes n'est pas ici.
+
+| # | Action | Pourquoi lui seul | Bloque |
+|---|---|---|---|
+| 1 | Décider s'il faut réécrire l'historique du dépôt public ROI (dernier commit signé avec une adresse personnelle) | Réécrire un historique public est irréversible et touche à l'identité de l'auteur | Publication propre du projet 3 |
+| 2 | Valider le diff du README public boamp (à venir de la session `session_01DLnErBy7q5QMe66jvAYU26`) avant tout push public | Toute publication exige son accord | Mise à jour du public boamp |
+| 3 | Décider de la fusion du kit #2 et du privé #65 après relecture Opus, si la relecture demande un choix | Fusion réservée par la règle si doute | Projet 1 |
+| 4 | Lever la limite de dépense GitHub, ou confirmer que la CI passe sur les runners du VPS (règle « CI gratuite ») | Réglage de facturation du compte | CI des PR (la PR #26 boamp a été fusionnée sans CI) |
+| 5 | Publication de mcp-dpe-fr sur PyPI : créer le compte et déclarer l'éditeur de confiance (OIDC) si ce n'est pas fait ; non vérifié | Compte chez un prestataire | Projet 5 |
+| 6 | Relire et compléter les `[À COMPLÉTER]` des brouillons (CV, lettre, synthèse des projets) | Faits personnels que les sessions ne connaissent pas | Candidature |
+| 7 | Envoyer la candidature (Technical Deployment Lead, Paris), cible vers le 15/12 ; aucune session n'envoie | Règle : brouillons seulement | Candidature |
+| 8 | Dire si l'on vise aussi Applied AI Engineer, Enterprise (Paris) en seconde candidature (BACKLOG-FULL-ACESS.md) | Choix de stratégie | Adaptation du CV et de la lettre |
+| 9 | Piste 6 (articles et meetup) : choisir les sujets, le lieu et la date du meetup ; publier les articles | Publication et engagement public | Projet 6 |
+| 10 | Si les skills CV doivent rester dans l'environnement Default : valider l'ajout au script de démarrage (commits épinglés plus haut) | Modification de l'environnement | Skills disponibles à chaque session |

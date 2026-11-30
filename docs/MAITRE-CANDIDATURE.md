@@ -32,7 +32,7 @@ Règles : dépôts publics sans fusion par l'API, commit anonyme, aucun nom de c
 
 - Aucune session active : toutes les sous-sessions sont archivées.
 - Projet 4, étude de cas CA-App en anglais (`session_01DLnEr9mEuWdE87nQU1r8Ze`) : brouillon dans la PR #276 (non fusionnée) ; la vérification VPS n'a pas été faite et les chiffres viennent de la note du 12/11.
-- Relecture Opus : kit #2 et privé #65 fusionnés (`session_01DLnEr97cj6XaHfSecbSW83`) ; la branche `claude/maitre-candidature` du kit reste à supprimer à la main.
+- Relecture Opus : kit #2 et privé #65 fusionnés (`session_01DLnEr97cj6XaHfSecbSW83`).
 - README public boamp (`session_01DLnErBy7q5QMe66jvAYU26`) : le run de 500 avis est ajouté aux deux README ; le hash de gel de `reports/results-v2.md` est encore l'ancien.
 - Publié sur LinkedIn : les deux articles du kit (FR et EN). BOAMP et ROI restent en brouillon.
 

@@ -28,10 +28,13 @@ Règles : dépôts publics sans fusion par l'API, commit anonyme, aucun nom de c
 5. Publication mcp-dpe-fr sur PyPI (après relecture).
 6. Brouillons de candidature (CV, lettre, page de synthèse des 4 projets) : `[À COMPLÉTER]` pour tout fait non documenté. Envoi par l'auteur seul.
 
-## Sous-sessions actives
+## Sous-sessions actives (état au 30/11)
 
-- Projet 4, étude de cas CA-App en anglais : `session_01DLnEr9mEuWdE87nQU1r8Ze` (Sonnet, en cours, brouillon en PR, rien publié).
-- En attente : relecture Opus du kit (#2) et du privé (#65) (`session_01DLnEr97cj6XaHfSecbSW83`) ; diff du README public boamp (`session_01DLnErBy7q5QMe66jvAYU26`, à montrer à Julian avant tout push public).
+- Aucune session active : toutes les sous-sessions sont archivées.
+- Projet 4, étude de cas CA-App en anglais (`session_01DLnEr9mEuWdE87nQU1r8Ze`) : brouillon dans la PR #276 (non fusionnée) ; la vérification VPS n'a pas été faite et les chiffres viennent de la note du 12/11.
+- Relecture Opus : kit #2 et privé #65 fusionnés (`session_01DLnEr97cj6XaHfSecbSW83`) ; la branche `claude/maitre-candidature` du kit reste à supprimer à la main.
+- README public boamp (`session_01DLnErBy7q5QMe66jvAYU26`) : le run de 500 avis est ajouté aux deux README ; le hash de gel de `reports/results-v2.md` est encore l'ancien.
+- Publié sur LinkedIn : les deux articles du kit (FR et EN). BOAMP et ROI restent en brouillon.
 
 ## Liste CV complète (retrouvée sur le VPS, SESSION.md de CA_Webhosting, 16/11)
 

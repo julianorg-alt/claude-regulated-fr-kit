@@ -40,7 +40,7 @@ Règles : dépôts publics sans fusion par l'API, commit anonyme, aucun nom de c
 3. Calculateur de retour sur investissement (ai-roi-value-case).
 4. Étude de cas CA-App en anglais (sous-session ouverte le 29/11).
 5. Serveur MCP sur données ouvertes (mcp-dpe-fr).
-6. Articles et meetup (attend la fin des projets 1 à 3 et 5).
+6. Articles et meetup (attend la fin des projets 1 à 3 et 5). Déjà publiés sur LinkedIn par Julian (constaté sur son profil le 30/11) : « Claude dans une banque française : un kit qui vérifie où partent les données » et sa version anglaise « Claude in a French bank: a kit that checks where your data goes » (projet 1). Les articles des projets 2 et 3 restent des brouillons non publiés.
 
 ## Skills CV installés (29/11, audités : aucun appel réseau ni exécution dans les SKILL.md et scripts)
 
@@ -62,5 +62,5 @@ Mis à jour le 29/11/2026. Ce que les sessions peuvent faire elles-mêmes n'est 
 | 6 | Relire et compléter les `[À COMPLÉTER]` des brouillons (CV, lettre, synthèse des projets) | Faits personnels que les sessions ne connaissent pas | Candidature |
 | 7 | Envoyer la candidature (Technical Deployment Lead, Paris), cible vers le 15/12 ; aucune session n'envoie | Règle : brouillons seulement | Candidature |
 | 8 | Dire si l'on vise aussi Applied AI Engineer, Enterprise (Paris) en seconde candidature (BACKLOG-FULL-ACESS.md) | Choix de stratégie | Adaptation du CV et de la lettre |
-| 9 | Piste 6 (articles et meetup) : choisir les sujets, le lieu et la date du meetup ; publier les articles | Publication et engagement public | Projet 6 |
+| 9 | Piste 6 (articles et meetup) : choisir les sujets, le lieu et la date du meetup ; publier les articles de BOAMP et ROI (celui du kit est publié, FR et EN) | Publication et engagement public | Projet 6 |
 | 10 | Si les skills CV doivent rester dans l'environnement Default : valider l'ajout au script de démarrage (commits épinglés plus haut) | Modification de l'environnement | Skills disponibles à chaque session |

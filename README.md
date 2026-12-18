@@ -1,5 +1,7 @@
 # claude-regulated-fr
 
+Write-up on LinkedIn: [Claude in a French bank: a kit that checks where your data goes](https://www.linkedin.com/pulse/claude-french-bank-kit-checks-where-your-data-goes-julian-bringold-ivdlc/). French version: [Claude dans une banque française : un kit qui vérifie où partent les données](https://www.linkedin.com/pulse/claude-dans-une-banque-fran%C3%A7aise-un-kit-qui-v%C3%A9rifie-o%C3%B9-bringold-cojgc/).
+
 Reference kit for deploying Claude in French regulated organisations: banks, insurers, healthcare providers and public bodies.
 
 The kit does not ship a chat interface. It ships the layer that hyperscaler landing zones and risk catalogues leave out: proof of where requests are processed, an LLM gateway, pseudonymisation of French personal data, governance of agents and MCP servers, evaluation in French, and a compliance file that ties every control to a legal text and to an automated test.
